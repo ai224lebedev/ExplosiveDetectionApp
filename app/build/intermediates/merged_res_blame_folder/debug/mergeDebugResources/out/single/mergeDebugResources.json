@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.example.dangerdetector.app-debug-56:/xml_file_paths.xml.flat",
+        "source": "com.example.dangerdetector.app-main-58:/xml/file_paths.xml"
+    }
+]
